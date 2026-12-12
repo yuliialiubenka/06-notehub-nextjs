@@ -57,11 +57,11 @@ app/
     notes/
         page.tsx                SSR: prefetch of the notes list and cache hydration
         Notes.client.tsx        notes query, pagination, debounced search, modal state
-        NoteDetails.client.tsx  note query by id from useParams, loading and error states
         loading.tsx
         error.tsx               error message for the notes list
         [id]/
             page.tsx            SSR: prefetch of a single note and cache hydration
+            NoteDetails.client.tsx  note query by id, loading and error states
             loading.tsx
             error.tsx           error message for note details
 components/
