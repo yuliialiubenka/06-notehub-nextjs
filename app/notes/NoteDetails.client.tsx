@@ -3,6 +3,7 @@
 import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
 import css from './NoteDetails.module.css';
+import Loader from '@/components/Loader/Loader';
 import { fetchNoteById } from '@/lib/api';
 
 const dateFormatter = new Intl.DateTimeFormat('en-GB', {
@@ -24,7 +25,7 @@ export default function NoteDetailsClient() {
     });
 
     if (isLoading) {
-        return <p>Loading, please wait...</p>;
+        return <Loader />;
     }
 
     if (error || !note) {
